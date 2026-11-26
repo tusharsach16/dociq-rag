@@ -1,0 +1,25 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python environments, caches, and test output
+/env/
+/.venv/
+**/__pycache__/
+*.py[cod]
+*.log
+/.pytest_cache/
+/htmlcov/
+.coverage
+.coverage.*
+*.egg-info/
+
+# Frontend dependencies and build output
+/frontend/node_modules/
+/frontend/dist/
+/frontend/.vite/
+*.db
+
+# Local benchmark/sample output
+sample_resume_metrics.txt
